@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nin Eyes | Prothésiste Ciliaire</title>
+  <meta name="description" content="Nin Eyes, prothésiste ciliaire, spécialiste des extensions de cils. Prestations haut de gamme pour sublimer votre regard dans un univers beauté élégant et raffiné." />
+  <meta name="keywords" content="Nin Eyes, prothésiste ciliaire, extensions de cils, volume russe, beauté du regard, pose de cils, lash artist, cil à cil, remplissage cils, technicienne de cils, institut beauté, rehaussement de cils, regard glamour, salon esthétique, beauté femme" />
+  <meta name="author" content="Nin Eyes" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="fr" />
+
+  <link rel="canonical" href="https://nin-eyes.github.io/nineyes/index.html" />
+  <link rel="icon" type="image/x-icon" href="images/icon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="Nin Eyes | Prothésiste Ciliaire" />
+  <meta property="og:description" content="Extensions de cils, volume russe et prestations haut de gamme pour sublimer votre regard." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/hero.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nin Eyes | Prothésiste Ciliaire" />
+  <meta name="twitter:description" content="Experte beauté du regard depuis 9 ans." />
+  <meta name="twitter:image" content="images/hero.jpg" />
+
+  <style>
+    :root {
+      --beige: #f5f1eb;
+      --cream: #faf8f5;
+      --taupe: #cbb8aa;
+      --rose: #d8b4b0;
+      --brown: #8d6e63;
+      --dark: #2d2a28;
+      --text: #5c534d;
+      --white: #ffffff;
+      --border: rgba(0,0,0,0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text);
+      background-color: var(--cream);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title span {
+      font-size: 14px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--brown);
+    }
+
+    .section-title h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 58px;
+      font-weight: 500;
+      color: var(--dark);
+      margin-top: 10px;
+    }
+
+    /* ================= HEADER ================= */
+
+    header {
+      width: 100%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 999;
+      background: rgba(250,248,245,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .logo h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px;
+      color: var(--dark);
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 40px;
+    }
+
+    nav a {
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0%;
+      height: 1px;
+      background: var(--brown);
+      transition: 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(rgba(35,30,28,0.45), rgba(35,30,28,0.45)),
+      url('images/hero.jpg') center/cover no-repeat;
+      position: relative;
+      margin-top: 90px;
+    }
+
+    /*
+      IMAGE HERO À AJOUTER :
+      /images/hero.jpg
+      Dimensions recommandées :
+      1920x1200px
+    */
+
+    .hero-content {
+      max-width: 700px;
+      color: white;
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      margin-bottom: 20px;
+    }
+
+    .hero h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 90px;
+      line-height: 0.95;
+      font-weight: 500;
+      margin-bottom: 30px;
+    }
+
+    .hero h2 span {
+      font-style: italic;
+      color: #f2ddd9;
+    }
+
+    .hero p {
+      max-width: 520px;
+      margin-bottom: 40px;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 34px;
+      border: 1px solid rgba(255,255,255,0.4);
+      color: white;
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 3px;
+      transition: 0.4s;
+    }
+
+    .btn:hover {
+      background: white;
+      color: var(--dark);
+    }
+
+    /* ================= ABOUT ================= */
+
+    .about {
+      background: var(--white);
+    }
+
+    .about-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+    }
+
+    .about-image img {
+      border-radius: 6px;
+      object-fit: cover;
+      height: 700px;
+      width: 100%;
+    }
+
+    /*
+      IMAGE ABOUT À AJOUTER :
+      /images/about.jpg
+      Dimensions recommandées :
+      900x1200px
+    */
+
+    .about-content h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 58px;
+      line-height: 1;
+      margin-bottom: 30px;
+      color: var(--dark);
+    }
+
+    .about-content h3 span {
+      font-style: italic;
+      color: var(--brown);
+    }
+
+    .about-content p {
+      margin-bottom: 25px;
+    }
+
+    .signature {
+      margin-top: 40px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: var(--brown);
+    }
+
+    /* ================= SERVICES ================= */
+
+    .services {
+      background: var(--beige);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 35px;
+    }
+
+    .service-card {
+      background: white;
+      padding-bottom: 30px;
+      transition: 0.4s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    /*
+      IMAGES SERVICES :
+      /images/service-1.jpg
+      /images/service-2.jpg
+      /images/service-3.jpg
+
+      Dimensions recommandées :
+      800x1000px
+    */
+
+    .service-content {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .service-content h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px;
+      margin-bottom: 15px;
+      color: var(--dark);
+    }
+
+    /* ================= GALLERY ================= */
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-grid img {
+      height: 420px;
+      width: 100%;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+
+    .gallery-grid img:hover {
+      opacity: 0.85;
+      transform: scale(1.02);
+    }
+
+    /*
+      IMAGES GALERIE :
+      /images/gallery-1.jpg à gallery-8.jpg
+
+      Dimensions recommandées :
+      800x1000px
+    */
+
+    /* ================= CTA ================= */
+
+    .cta {
+      background:
+      linear-gradient(rgba(25,20,18,0.65), rgba(25,20,18,0.65)),
+      url('images/cta.jpg') center/cover no-repeat;
+      text-align: center;
+      color: white;
+    }
+
+    /*
+      IMAGE CTA :
+      /images/cta.jpg
+
+      Dimensions recommandées :
+      1920x1000px
+    */
+
+    .cta h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 72px;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .cta p {
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 40px;
+      color: rgba(255,255,255,0.85);
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer {
+      background: #1f1b19;
+      color: rgba(255,255,255,0.75);
+      padding-top: 80px;
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 50px;
+      padding-bottom: 60px;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .footer-logo img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+    }
+
+    .footer-logo h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      color: white;
+      font-weight: 500;
+    }
+
+    .footer-column h4 {
+      color: white;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 12px;
+    }
+
+    .socials {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .socials a {
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255,255,255,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      background: var(--rose);
+      border-color: var(--rose);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+      padding: 25px 0;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width: 1100px) {
+
+      .hero h2 {
+        font-size: 70px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+
+      .about-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .about-image img {
+        height: 550px;
+      }
+    }
+
+    @media(max-width: 768px) {
+
+      nav {
+        position: fixed;
+        top: 90px;
+        right: -100%;
+        width: 100%;
+        height: calc(100vh - 90px);
+        background: var(--cream);
+        transition: 0.4s;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      nav.active {
+        right: 0;
+      }
+
+      nav ul {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav a {
+        font-size: 18px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        text-align: center;
+      }
+
+      .hero-content {
+        margin: auto;
+      }
+
+      .hero h2 {
+        font-size: 52px;
+      }
+
+      .section-title h2 {
+        font-size: 42px;
+      }
+
+      .about-content h3 {
+        font-size: 42px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta h2 {
+        font-size: 46px;
+      }
+
+      section {
+        padding: 80px 0;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+
+  <header>
+    <div class="container navbar">
+
+      <a href="#" class="logo">
+        <img src="images/logo.jpg" alt="Logo Nin Eyes">
+        <!--
+          LOGO À AJOUTER :
+          /images/logo.jpg
+          Format recommandé :
+          500x500px
+        -->
+        <h1>Nin Eyes</h1>
+      </a>
+
+      <nav id="nav">
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Galerie</a></li>
+          <li><a href="#contact">Contacts / RDV</a></li>
+        </ul>
+      </nav>
+
+      <div class="menu-toggle" id="menu-toggle">
+        ☰
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="hero-content">
+
+        <div class="hero-subtitle">
+          Prothésiste Ciliaire depuis 9 ans
+        </div>
+
+        <h2>
+          Sublimez votre <span>regard</span>
+        </h2>
+
+        <p>
+          Nin Eyes vous accueille dans un univers raffiné dédié à la beauté du regard.
+          Extensions de cils, volume russe et prestations sur-mesure réalisées avec
+          passion, précision et élégance.
+        </p>
+
+        <a href="#contact" class="btn">
+          Prendre rendez-vous
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+
+  <section class="about" id="about">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>À propos</span>
+        <h2>Bienvenue chez Nin Eyes</h2>
+      </div>
+
+      <div class="about-wrapper">
+
+        <div class="about-image">
+          <img src="images/about.jpg" alt="">
+        </div>
+
+        <div class="about-content">
+
+          <h3>
+            Une expertise beauté depuis <span>9 ans</span>
+          </h3>
+
+          <p>
+            Passionnée par l’esthétique du regard et le détail parfait,
+            Nin Eyes accompagne chaque cliente avec une approche personnalisée
+            afin de révéler sa beauté naturelle.
+          </p>
+
+          <p>
+            Chaque prestation est réalisée avec minutie dans une ambiance douce,
+            élégante et apaisante, afin d’offrir une expérience premium et un résultat durable.
+          </p>
+
+          <p>
+            Le travail est entièrement adapté à la morphologie des yeux,
+            aux envies et au style de chaque cliente.
+          </p>
+
+          <div class="signature">
+            Nin Eyes
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+
+  <section class="services" id="services">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>Prestations</span>
+        <h2>Services beauté</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+
+          <img src="images/service-1.jpg" alt="">
+
+          <div class="service-content">
+
+            <h4>Extensions de cils</h4>
+
+            <p>
+              Un rendu élégant et naturel pour intensifier votre regard tout en finesse.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="service-card">
+
+          <img src="images/service-2.jpg" alt="">
+
+          <div class="service-content">
+
+            <h4>Volume russe</h4>
+
+            <p>
+              Une technique sophistiquée pour un effet glamour et volumineux.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="service-card">
+
+          <img src="images/service-3.jpg" alt="">
+
+          <div class="service-content">
+
+            <h4>Retouches</h4>
+
+            <p>
+              Gardez un résultat impeccable grâce à des retouches régulières.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+
+  <section id="gallery">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>Galerie</span>
+        <h2>Réalisations</h2>
+      </div>
+
+      <div class="gallery-grid">
+
+        <img src="images/gallery-1.jpg" alt="">
+        <img src="images/gallery-2.jpg" alt="">
+        <img src="images/gallery-3.jpg" alt="">
+        <img src="images/gallery-4.jpg" alt="">
+        <img src="images/gallery-5.jpg" alt="">
+        <img src="images/gallery-6.jpg" alt="">
+        <img src="images/gallery-7.jpg" alt="">
+        <img src="images/gallery-8.jpg" alt="">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CTA ================= -->
+
+  <section class="cta" id="contact">
+
+    <div class="container">
+
+      <h2>
+        Réservez votre moment beauté
+      </h2>
+
+      <p>
+        Prenez rendez-vous dès aujourd’hui et profitez d’une prestation haut de gamme
+        dédiée à la mise en valeur de votre regard.
+      </p>
+
+      <a href="#" class="btn">
+        Contact & RDV
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-content">
+
+        <div class="footer-column">
+
+          <div class="footer-logo">
+            <img src="images/logo.jpg" alt="">
+            <h3>Nin Eyes</h3>
+          </div>
+
+          <p>
+            Studio spécialisé dans la beauté du regard.
+            Extensions de cils et prestations premium depuis 9 ans.
+          </p>
+
+          <div class="socials">
+            <a href="https://www.instagram.com/nin_eyes_/">IG</a>
+            <a href="#">FB</a>
+            <a href="#">TT</a>
+          </div>
+
+        </div>
+
+        <div class="footer-column">
+
+          <h4>Navigation</h4>
+
+          <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Galerie</a></li>
+          </ul>
+
+        </div>
+
+        <div class="footer-column">
+
+          <h4>Contact</h4>
+
+          <ul>
+            <li>📍 Ville à ajouter</li>
+            <li>📞 Téléphone à ajouter</li>
+            <li>✉️ Mail à ajouter</li>
+            <li>🕒 Sur rendez-vous uniquement</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Nin Eyes — Tous droits réservés
+    </div>
+
+  </footer>
+
+  <!-- ================= JS MENU MOBILE ================= -->
+
+  <script>
+
+    const menuToggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav');
+
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+
+  </script>
+
+</body>
+</html>
