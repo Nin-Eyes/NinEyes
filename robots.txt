@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nin-eyes.github.io/nineyes/sitemap.xml
